@@ -1,4 +1,4 @@
-**9/2/15 ** 
+**9/2/15**  
 Finalized idea:  
 Dungeon crawler  
 Preferably 3D  
@@ -9,6 +9,6 @@ Pathfinding
 Procedural generation of floors/rooms  
 Enemy AI  
   
-**16/2/15 ** 
+**16/2/15**  
 Decided on using MonoGame  
 Started MonoGame tutorials  
