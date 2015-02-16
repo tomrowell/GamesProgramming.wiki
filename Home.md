@@ -10,5 +10,6 @@ Procedural generation of floors/rooms
 Enemy AI  
   
 **16/2/15**  
-Decided on using MonoGame  
+Decided on using MonoGame with XNA for pipeline  
 Started MonoGame tutorials  
+
