@@ -1,11 +1,11 @@
 **9/2/15**  
   
-Finalized idea:  
+Finalized idea:
 * Dungeon crawler  
 * Preferably 3D  
 * Top-down camera  
   
-Implements:  
+Implements:
 * Pathfinding  
 * Procedural generation of floors/rooms  
 * Enemy AI  
