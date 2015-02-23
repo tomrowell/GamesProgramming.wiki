@@ -17,4 +17,4 @@ Implements:
 * Adapted tutorials for MonoGame 3.2 to learn how to use MonoGame 3.3  
 * Learned how to use the content pipeline provided with MonoGame 3.3  
 ![Proof of MonoGame practice](http://i.imgur.com/WuvomtL.png)  
-* Couldn't get fonts working within MonoGame 3.3
+* Got fonts working within MonoGame 3.3, but unable to change font or font size
