@@ -1,5 +1,5 @@
 **9/2/15**  
-Finalized idea:  
+* Finalized idea:  
 Dungeon crawler  
 Preferably 3D  
 Top-down camera  
