@@ -21,4 +21,5 @@ Implements:
 ![Proof of MonoGame practice](http://i.imgur.com/mKzjp8d.png)  
   
 **2/3/15**  
-* Used texture atlases to input an animated sprite in MonoGame 3.3
+* Used texture atlases to input an animated sprite in MonoGame 3.3  
+* Finished learning the basics for making 2D games  
