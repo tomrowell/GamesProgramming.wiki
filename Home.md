@@ -19,3 +19,6 @@ Implements:
 * Learned how to use the content pipeline provided with MonoGame 3.3  
 * Got fonts working within MonoGame 3.3, but unable to change font or font size  
 ![Proof of MonoGame practice](http://i.imgur.com/mKzjp8d.png)  
+  
+**2/3/15**  
+* Used texture atlases to input an animated sprite in MonoGame 3.3
