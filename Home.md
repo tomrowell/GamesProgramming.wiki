@@ -23,3 +23,9 @@ Implements:
 **2/3/15**  
 * Used texture atlases to input an animated sprite  
 * Finished learning the basics for making 2D games  
+  
+**16/03/15**  
+* Created basic assets and started creation of game
+* Decided on a 2D game instead to save time
+* Implemented a basic algorithm to draw a room (can be used for procedural generation)
+![First room generated](http://i.imgur.com/5MOJ6xX.png)
