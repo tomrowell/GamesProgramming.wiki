@@ -24,8 +24,13 @@ Implements:
 * Used texture atlases to input an animated sprite  
 * Finished learning the basics for making 2D games  
   
-**16/03/15**  
+**16/3/15**  
 * Created basic assets and started creation of game
 * Decided on a 2D game instead to save time
 * Implemented a basic algorithm to draw a room (can be used for procedural generation)
 ![First room generated](http://i.imgur.com/5MOJ6xX.png)
+  
+**23/3/15**
+* Implemented basic player and movement
+* Movement speed is currently based on update speed
+* Interaction with walls needs work
