@@ -33,4 +33,10 @@ Implements:
 **23/3/15**
 * Implemented basic player and movement
 * Movement speed is currently based on update speed
-* Interaction with walls needs work
+* Interaction with walls needs work  
+  
+**13/04/15**  
+* Fixed interaction with walls  
+* Next level now occurs when player walks over stairs  
+* Basic procedural generation implemented  
+* GitHub repository started
