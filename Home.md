@@ -39,4 +39,10 @@ Implements:
 * Fixed interaction with walls  
 * Next level now occurs when player walks over stairs  
 * Basic procedural generation implemented  
-* GitHub repository started
+* GitHub repository started  
+  
+**14/04/15**  
+* Game size increased  
+* Procedural generation improved  
+* Path from player to stairs always available  
+![Randomly generated level](http://i.imgur.com/MZ1sszV.png)
