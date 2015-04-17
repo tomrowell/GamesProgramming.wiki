@@ -45,4 +45,9 @@ Implements:
 * Game size increased  
 * Procedural generation improved  
 * Path from player to stairs always available  
-![Randomly generated level](http://i.imgur.com/MZ1sszV.png)
+![Randomly generated level](http://i.imgur.com/MZ1sszV.png)  
+  
+**17/04/15**  
+* Changed the player to move in real time as opposed to update time  
+* Fixed interactions with walls occasionally allowing the player to walk through them  
+* Converted all player related variable into a single player class  
