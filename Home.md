@@ -51,3 +51,8 @@ Implements:
 * Changed the player to move in real time as opposed to update time  
 * Fixed interactions with walls occasionally allowing the player to walk through them  
 * Converted all player related variable into a single player class  
+  
+**18/04/15**  
+* Enemy class created  
+* Basic pathfinding for enemies implemented  
+* Added a timer that activates every time an enemy damages the player which stops that enemy from acting for 1 second  
