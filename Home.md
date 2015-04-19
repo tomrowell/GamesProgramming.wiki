@@ -56,3 +56,9 @@ Implements:
 * Enemy class created  
 * Basic pathfinding for enemies implemented  
 * Added a timer that activates every time an enemy damages the player which stops that enemy from acting for 1 second  
+  
+**19/04/15**  
+* Added chests to each floor (occasionally not appearing)  
+* Added equipment that can be gathered from the chests  
+* Added charges to the equipment that are reduced by using them  
+  
