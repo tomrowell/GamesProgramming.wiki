@@ -62,3 +62,7 @@ Implements:
 * Added equipment that can be gathered from the chests  
 * Added charges to the equipment that are reduced by using them  
   
+**20/04/15**  
+* Added a camera class that follows the player  
+* Added a HUD that displays important information  
+* Added a death screen with the option to restart the game when dead
