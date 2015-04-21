@@ -65,4 +65,5 @@ Implements:
 **20/04/15**  
 * Added a camera class that follows the player  
 * Added a HUD that displays important information  
-* Added a death screen with the option to restart the game when dead
+* Added a death screen with the option to restart the game when dead  
+![Finished camera and HUD](http://i.imgur.com/k40S78L.png)
